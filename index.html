@@ -467,6 +467,23 @@ footer { background: linear-gradient(to bottom, transparent, rgba(7,9,14,.85)); 
   .reveal, .tech-card { filter: none !important; }
   .tower img { animation-duration: 900ms; }
 }
+
+/* ===== Que nada se salga del ancho del celular ===== */
+html { overflow-x: clip; }
+body { overflow-x: clip; max-width: 100vw; }
+#cuentas .apple-head > div:last-child { width: 100%; max-width: 100%; min-width: 0; }
+#cuentas .apple-head > div:last-child > * { min-width: 0; }
+main [role="tablist"] { max-width: 100%; scrollbar-width: none; }
+main [role="tablist"]::-webkit-scrollbar { display: none; }
+@media (max-width: 639px) {
+  #cuentas .apple-head > div:last-child { align-items: stretch; }
+  main #searchInput { width: 100%; }
+  main [role="tablist"] { justify-content: flex-start; }
+}
+
+@media (max-width: 767px) {
+  .tower img { height: max(170vh, 205vw); height: max(170lvh, 205vw); }
+}
 </style>
 </head>
 <body class="selection:bg-crimson selection:text-white">
